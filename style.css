@@ -1,0 +1,233 @@
+/* ================= Base Styles ================= */
+* {
+    box-sizing: border-box; 
+}
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #121212; 
+    color: #e0e0e0; 
+    margin: 0; 
+    padding: 0; 
+    line-height: 1.6; 
+    scroll-behavior: smooth; 
+    overflow-x: hidden; 
+}
+
+header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 15px 5%; 
+    background-color: rgba(26, 26, 26, 0.95); 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    border-bottom: 1px solid #333; 
+    backdrop-filter: blur(5px); 
+    width: 100%; 
+}
+.logo span { color: #ff5722; } 
+.nav-links { display: flex; align-items: center; }
+.nav-links a { color: #bbb; text-decoration: none; margin-left: 30px; font-weight: 600; transition: color 0.3s ease; }
+.nav-links a:hover { color: #ff5722; }
+.btn-cv { color: #ff5722 !important; border: 2px solid #ff5722; padding: 8px 20px; border-radius: 25px; transition: all 0.3s ease !important; }
+.btn-cv:hover { background-color: #ff5722; color: #121212 !important; }
+
+/* ================= 2-Column Main Layout Wrapper ================= */
+.main-layout-container {
+    display: grid;
+    /* สัดส่วนคอลัมน์ซ้าย 38% ขวา 62% */
+    grid-template-columns: 38fr 62fr; 
+    /* ระยะห่างระหว่างกล่อง */
+    gap: 25px; 
+    /* ความกว้างของหน้าจอรวม */
+    max-width: 1600px;
+    margin: 40px auto;
+    /* ระยะขอบซ้ายขวา */
+    padding: 0 2%;
+    align-items: start;
+}
+
+/* ================= Info Card (กล่องเนื้อหาหลัก) ================= */
+.info-card {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #333;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    margin-bottom: 25px;
+}
+
+/* ================= Column Left (About, Education, Experience, SKILL) ================= */
+.column-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.bio h2 { font-size: 2rem; margin-top: 0; color: #fff; }
+.bio p { font-size: 1.05rem; color: #bbb; margin-bottom: 30px; text-indent: 20px; }
+.contact-info h3 { font-size: 1.4rem; color: #fff; margin-bottom: 15px; }
+.contact-info ul { list-style: none; padding: 0; }
+.contact-info li { margin-bottom: 10px; font-weight: 500; color: #ccc; }
+.contact-info li strong { color: #ff5722; }
+
+.profile-image-wrapper { display: flex; justify-content: center; align-items: center; margin-bottom: 25px; }
+.id-card-placeholder { 
+    width: 100%; 
+    max-width: 240px; 
+    height: 320px; 
+    background: #ff5722; 
+    border-radius: 15px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    box-shadow: 5px 10px 20px rgba(255, 87, 34, 0.2); 
+    overflow: hidden; 
+}
+
+.section-title { font-size: 1.4rem; color: #fff; margin-bottom: 20px; border-bottom: 2px solid #333; padding-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+
+.timeline-item { position: relative; padding-left: 20px; margin-bottom: 25px; border-left: 2px solid #444; }
+.timeline-item::before { content: ''; position: absolute; left: -6px; top: 5px; width: 10px; height: 10px; background: #ff5722; border-radius: 50%; }
+.timeline-date { font-weight: bold; color: #888; font-size: 0.9rem; }
+.timeline-title { font-weight: bold; color: #fff; font-size: 1.1rem; margin: 5px 0 2px 0; }
+.timeline-desc { color: #aaa; font-size: 0.95rem; margin: 0; }
+
+/* จัดการ SKILL ในคอลัมน์ซ้าย */
+.skill-container { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 12px; 
+}
+.skill-box {
+    background: #151515; 
+    border: 1px solid #333; 
+    border-radius: 12px; 
+    padding: 12px 8px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+    width: 82px;  
+    height: 82px;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+.skill-box:hover { 
+    transform: translateY(-5px); 
+    border-color: #ff5722; 
+    box-shadow: 0 5px 15px rgba(255, 87, 34, 0.15); 
+}
+.skill-icon {
+    width: 36px;  
+    height: 36px; 
+    object-fit: contain; 
+    margin-bottom: 6px;
+}
+.skill-name {
+    font-size: 0.7rem;
+    color: #ddd;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ================= Column Right (Certificate, Works) ================= */
+.column-right {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= Portfolio Works Section ================= */
+.portfolio-section h2.main-title { text-align: left; font-size: 2.2rem; margin-bottom: 30px; color: #fff; border-bottom: 2px solid #333; padding-bottom: 10px; margin-top:0;}
+.work-category { margin-bottom: 45px; }
+.work-category h3 { font-size: 1.6rem; color: #ff5722; border-left: 5px solid #ff5722; padding-left: 12px; margin-bottom: 20px; }
+
+/* Grid ระบบการ์ดผลงาน */
+.work-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 25px; 
+}
+
+/* สไตล์ของการ์ดผลงาน */
+.work-card { 
+    background: #151515; 
+    border-radius: 12px; 
+    overflow: hidden; 
+    border: 1px solid #333; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3); 
+    transition: transform 0.3s, border-color 0.3s; 
+    cursor: pointer; 
+}
+.work-card:hover { 
+    transform: translateY(-8px); 
+    border-color: #ff5722; 
+}
+
+/* ================= กรอบรูปผลงาน (ปรับให้สัดส่วน 16:9 และภาพกึ่งกลางพอดี) ================= */
+.media-container { 
+    width: 100%; 
+    aspect-ratio: 16 / 9; 
+    background: #111; 
+    position: relative; 
+    overflow: hidden; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+
+.media-container.vimeo-embed { height: auto; aspect-ratio: auto; }
+
+/* ตั้งค่ารูปภาพด้านในให้เต็มความสูง ไม่ยืด และไม่โดนตัด */
+.media-container img, .media-container video { 
+    height: 100%; 
+    width: auto; 
+    max-width: 100%; 
+    object-fit: contain; 
+}
+
+.media-label { position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,0.8); color: #fff; padding: 4px 10px; border-radius: 5px; font-size: 0.8rem; border: 1px solid #444; z-index: 5; }
+.click-hint { position: absolute; bottom: 10px; right: 10px; background: #ff5722; color: #fff; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; opacity: 0; transition: opacity 0.3s; z-index: 5;}
+.work-card:hover .click-hint { opacity: 1; }
+
+.work-info { padding: 20px; }
+.work-info h4 { margin: 0 0 10px 0; font-size: 1.15rem; color: #fff; line-height: 1.4; }
+.work-info p { font-size: 0.9rem; color: #aaa; margin-bottom: 15px; line-height: 1.5; }
+.tech-tags span { background: #2a2a2a; color: #ddd; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; margin-right: 5px; font-weight: 600; border: 1px solid #444; display: inline-block; margin-bottom: 5px;}
+
+/* Vimeo Wrapper */
+.vimeo-wrapper { position: relative; width: 100%; padding-bottom: 56.25%; height: 0; }
+.vimeo-wrapper iframe { position: absolute; top: 0; left: 0; width: 100% !important; height: 100% !important; border: 0; }
+
+/* ================= Modal / Popup & Slider Styles ================= */
+.modal-overlay { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.85); backdrop-filter: blur(5px); align-items: center; justify-content: center; }
+.modal-content { background: #1e1e1e; width: 90%; max-width: 1000px; max-height: 90vh; border-radius: 15px; overflow-y: auto; position: relative; border: 1px solid #444; display: flex; flex-direction: column; }
+.close-modal { position: absolute; top: 15px; right: 20px; color: #fff; font-size: 35px; font-weight: bold; cursor: pointer; z-index: 10; line-height: 1; background: rgba(0,0,0,0.5); width: 40px; height: 40px; text-align: center; border-radius: 50%; }
+.close-modal:hover { color: #ff5722; }
+
+/* Slider */
+.slider-container { width: 100%; height: 500px; background: #0a0a0a; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.slide { display: none; width: 100%; height: 100%; object-fit: contain; } 
+.slide.active { display: block; }
+
+.slider-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,87,34,0.7); color: white; border: none; padding: 15px 20px; cursor: pointer; font-size: 20px; border-radius: 50%; font-weight: bold; transition: 0.3s; z-index: 10;}
+.slider-btn:hover { background: #ff5722; }
+.prev-btn { left: 20px; }
+.next-btn { right: 20px; }
+
+.modal-info { padding: 30px; }
+.modal-info h2 { margin: 0 0 15px 0; color: #fff; }
+.modal-info p { color: #bbb; font-size: 1.1rem; margin-bottom: 20px; }
+
+footer { text-align: center; padding: 30px; background: #0a0a0a; color: #666; margin-top: 50px; border-top: 1px solid #222; }
+
+/* ================= Responsive (หน้าจอมือถือและแท็บเล็ต) ================= */
+@media (max-width: 1024px) {
+    .main-layout-container { grid-template-columns: 1fr; } /* ยุบรวมเป็นคอลัมน์เดียวแนวตั้งเมื่อเปิดในอุปกรณ์จอเล็ก */
+}
+
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .slider-container { height: 300px; }
+    .skill-container { justify-content: center; } 
+}
