@@ -82,7 +82,7 @@ header {
     display: flex; 
     align-items: center; 
     justify-content: center; 
-    box-shadow: 5px 10px 20px rgba(3, 91, 255, 0.2); 
+    box-shadow: 5px 10px 20px rgba(29, 247, 0, 0.2); 
     overflow: hidden; 
 }
 
