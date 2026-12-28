@@ -27,12 +27,12 @@ header {
     backdrop-filter: blur(5px); 
     width: 100%; 
 }
-.logo span { color: #035bff; } 
+.logo span { color: #1df700; } 
 .nav-links { display: flex; align-items: center; }
 .nav-links a { color: #bbb; text-decoration: none; margin-left: 30px; font-weight: 600; transition: color 0.3s ease; }
-.nav-links a:hover { color: #035bff; }
-.btn-cv { color: #035bff !important; border: 2px solid #035bff; padding: 8px 20px; border-radius: 25px; transition: all 0.3s ease !important; }
-.btn-cv:hover { background-color: #035bff; color: #121212 !important; }
+.nav-links a:hover { color: #1df700; }
+.btn-cv { color: #1df700 !important; border: 2px solid #1df700; padding: 8px 20px; border-radius: 25px; transition: all 0.3s ease !important; }
+.btn-cv:hover { background-color: #1df700; color: #121212 !important; }
 
 /* ================= 2-Column Main Layout Wrapper ================= */
 .main-layout-container {
@@ -70,14 +70,14 @@ header {
 .contact-info h3 { font-size: 1.4rem; color: #fff; margin-bottom: 15px; }
 .contact-info ul { list-style: none; padding: 0; }
 .contact-info li { margin-bottom: 10px; font-weight: 500; color: #ccc; }
-.contact-info li strong { color: #035bff; }
+.contact-info li strong { color: #1df700; }
 
 .profile-image-wrapper { display: flex; justify-content: center; align-items: center; margin-bottom: 25px; }
 .id-card-placeholder { 
     width: 100%; 
     max-width: 240px; 
     height: 320px; 
-    background: #035bff; 
+    background: #1df700; 
     border-radius: 15px; 
     display: flex; 
     align-items: center; 
@@ -89,7 +89,7 @@ header {
 .section-title { font-size: 1.4rem; color: #fff; margin-bottom: 20px; border-bottom: 2px solid #333; padding-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
 
 .timeline-item { position: relative; padding-left: 20px; margin-bottom: 25px; border-left: 2px solid #444; }
-.timeline-item::before { content: ''; position: absolute; left: -6px; top: 5px; width: 10px; height: 10px; background: #035bff; border-radius: 50%; }
+.timeline-item::before { content: ''; position: absolute; left: -6px; top: 5px; width: 10px; height: 10px; background: #1df700; border-radius: 50%; }
 .timeline-date { font-weight: bold; color: #888; font-size: 0.9rem; }
 .timeline-title { font-weight: bold; color: #fff; font-size: 1.1rem; margin: 5px 0 2px 0; }
 .timeline-desc { color: #aaa; font-size: 0.95rem; margin: 0; }
@@ -115,8 +115,8 @@ header {
 }
 .skill-box:hover { 
     transform: translateY(-5px); 
-    border-color: #035bff; 
-    box-shadow: 0 5px 15px rgba(3, 91, 255, 0.15); 
+    border-color: #1df700; 
+    box-shadow: 0 5px 15px rgba(29, 247, 0, 0.15); 
 }
 .skill-icon {
     width: 36px;  
@@ -140,7 +140,7 @@ header {
 /* ================= Portfolio Works Section ================= */
 .portfolio-section h2.main-title { text-align: left; font-size: 2.2rem; margin-bottom: 30px; color: #fff; border-bottom: 2px solid #333; padding-bottom: 10px; margin-top:0;}
 .work-category { margin-bottom: 45px; }
-.work-category h3 { font-size: 1.6rem; color: #035bff; border-left: 5px solid #035bff; padding-left: 12px; margin-bottom: 20px; }
+.work-category h3 { font-size: 1.6rem; color: #1df700; border-left: 5px solid #1df700; padding-left: 12px; margin-bottom: 20px; }
 
 /* Grid ระบบการ์ดผลงาน */
 .work-grid { 
@@ -161,7 +161,7 @@ header {
 }
 .work-card:hover { 
     transform: translateY(-8px); 
-    border-color: #035bff; 
+    border-color: #1df700; 
 }
 
 /* ================= กรอบรูปผลงาน (ปรับให้สัดส่วน 16:9 และภาพกึ่งกลางพอดี) ================= */
@@ -187,7 +187,7 @@ header {
 }
 
 .media-label { position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,0.8); color: #fff; padding: 4px 10px; border-radius: 5px; font-size: 0.8rem; border: 1px solid #444; z-index: 5; }
-.click-hint { position: absolute; bottom: 10px; right: 10px; background: #035bff; color: #fff; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; opacity: 0; transition: opacity 0.3s; z-index: 5;}
+.click-hint { position: absolute; bottom: 10px; right: 10px; background: #1df700; color: #fff; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; opacity: 0; transition: opacity 0.3s; z-index: 5;}
 .work-card:hover .click-hint { opacity: 1; }
 
 .work-info { padding: 20px; }
@@ -203,15 +203,15 @@ header {
 .modal-overlay { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.85); backdrop-filter: blur(5px); align-items: center; justify-content: center; }
 .modal-content { background: #1e1e1e; width: 90%; max-width: 1000px; max-height: 90vh; border-radius: 15px; overflow-y: auto; position: relative; border: 1px solid #444; display: flex; flex-direction: column; }
 .close-modal { position: absolute; top: 15px; right: 20px; color: #fff; font-size: 35px; font-weight: bold; cursor: pointer; z-index: 10; line-height: 1; background: rgba(0,0,0,0.5); width: 40px; height: 40px; text-align: center; border-radius: 50%; }
-.close-modal:hover { color: #035bff; }
+.close-modal:hover { color: #1df700; }
 
 /* Slider */
 .slider-container { width: 100%; height: 500px; background: #0a0a0a; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .slide { display: none; width: 100%; height: 100%; object-fit: contain; } 
 .slide.active { display: block; }
 
-.slider-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(3, 91, 255, 0.7); color: white; border: none; padding: 15px 20px; cursor: pointer; font-size: 20px; border-radius: 50%; font-weight: bold; transition: 0.3s; z-index: 10;}
-.slider-btn:hover { background: #035bff; }
+.slider-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(29, 247, 0, 0.7); color: white; border: none; padding: 15px 20px; cursor: pointer; font-size: 20px; border-radius: 50%; font-weight: bold; transition: 0.3s; z-index： 10;}
+.slider-btn:hover { background: #1df700; }
 .prev-btn { left: 20px; }
 .next-btn { right: 20px; }
 
